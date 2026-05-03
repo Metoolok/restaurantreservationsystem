@@ -1,0 +1,40 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="streamlit" />
+          <option value="opencv-python" />
+          <option value="numpy" />
+          <option value="pandas" />
+          <option value="scikit-image" />
+          <option value="scipy" />
+          <option value="pywt" />
+          <option value="ezdxf" />
+          <option value="shapely" />
+          <option value="torch" />
+          <option value="torchvision" />
+          <option value="scikit-learn" />
+          <option value="Pillow" />
+          <option value="matplotlib" />
+          <option value="SQLAlchemy" />
+          <option value="requests" />
+          <option value="Flask" />
+          <option value="python-dotenv" />
+          <option value="python-dateutil" />
+          <option value="Werkzeug" />
+          <option value="vpype" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
