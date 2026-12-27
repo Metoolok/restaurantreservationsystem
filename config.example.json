@@ -1,0 +1,6 @@
+{
+    "server": "localhost,1433",
+    "database": "RestoranRezervasyonDB",
+    "username": "restoran_app",
+    "password": "your_password"
+}

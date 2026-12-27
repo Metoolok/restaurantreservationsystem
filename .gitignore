@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# Şifre içerir
+config.json
+theme_config.json
